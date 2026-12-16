@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Melhores do Ano dos Primos 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #fff8f7;
+      --card-bg: #ffffff;
+      --card-border: #f0dadd;
+      --gold: #bf293b;
+      --gold-glow: rgba(191, 41, 59, 0.16);
+      --red-natal: #bd2639;
+      --green-natal: #14533c;
+      --text-main: #35272a;
+      --text-muted: #806d71;
+      --wine: #8f1d2d;
+      --soft-pink: #fff0f1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background:
+        radial-gradient(circle at 8% 8%, rgba(216, 67, 83, 0.07), transparent 24rem),
+        radial-gradient(circle at 92% 28%, rgba(216, 67, 83, 0.06), transparent 25rem),
+        linear-gradient(180deg, #fffdfc 0%, #fff7f6 58%, #fffafa 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding-bottom: 60px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      text-align: center;
+      padding: 58px 26px 50px;
+      margin: 8px 0 32px;
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      border-radius: 30px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(255,255,255,.16), transparent 27%),
+        radial-gradient(circle at 88% 90%, rgba(255,220,220,.13), transparent 30%),
+        linear-gradient(135deg, #d23b4c 0%, #b92539 52%, #8f1d2d 100%);
+      box-shadow: 0 18px 42px rgba(131, 25, 43, 0.19), inset 0 1px 0 rgba(255,255,255,.28);
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      opacity: .48;
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,.62) 1px, transparent 1.8px),
+        radial-gradient(circle, rgba(255,224,190,.55) 1.3px, transparent 2px);
+      background-size: 38px 38px, 61px 61px;
+      background-position: 3px 7px, 20px 25px;
+      mask-image: linear-gradient(115deg, #000, transparent 72%);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      color: #fff8f4;
+      padding: 8px 17px;
+      border-radius: 99px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.45px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.12);
+    }
+
+    h1 {
+      position: relative;
+      max-width: 760px;
+      margin: 0 auto 13px;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.25rem, 6vw, 4.15rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -.7px;
+      color: #fff;
+      text-wrap: balance;
+      text-shadow: 0 3px 18px rgba(74, 10, 20, .2);
+      -webkit-text-fill-color: #fff;
+    }
+
+    header p {
+      max-width: 620px;
+      margin: 0 auto;
+      color: rgba(255, 246, 245, .91);
+      font-size: clamp(.95rem, 2vw, 1.08rem);
+      line-height: 1.6;
+    }
+
+    .glass-card {
+      position: relative;
+      background: rgba(255, 255, 255, .94);
+      border: 1px solid var(--card-border);
+      border-radius: 21px;
+      padding: 25px;
+      margin-bottom: 21px;
+      box-shadow: 0 8px 25px rgba(92, 35, 43, .055), 0 2px 6px rgba(92, 35, 43, .025);
+      transition: box-shadow .2s ease, border-color .2s ease;
+    }
+
+    .glass-card:hover {
+      border-color: #e9c6cb;
+      box-shadow: 0 12px 30px rgba(92, 35, 43, .075), 0 2px 7px rgba(92, 35, 43, .025);
+    }
+
+    .question-header {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 19px;
+    }
+
+    .q-number {
+      background: linear-gradient(145deg, #d94a59, #ad2034);
+      color: #fff;
+      font-weight: 800;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: .9rem;
+      box-shadow: 0 4px 10px rgba(189, 38, 57, .2);
+    }
+
+    .q-title {
+      color: #3c292d;
+      font-size: 1.18rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    /* Grid de participantes */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+      gap: 11px;
+    }
+
+    .person-card {
+      min-height: 126px;
+      background: #fffdfd;
+      border: 1.5px solid #f0e2e3;
+      border-radius: 16px;
+      padding: 13px 7px 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .person-card:hover {
+      transform: translateY(-3px);
+      background: #fff8f8;
+      border-color: #e5aeb6;
+      box-shadow: 0 7px 17px rgba(162, 39, 57, .09);
+    }
+
+    .person-card.selected {
+      background: linear-gradient(180deg, #fff1f2 0%, #fffafa 100%);
+      border-color: #c52b40;
+      box-shadow: 0 0 0 2px rgba(197, 43, 64, .08), 0 8px 18px rgba(162, 39, 57, .12);
+      transform: translateY(-2px);
+    }
+
+    .person-avatar {
+      width: 67px;
+      height: 67px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #f0dadd;
+      margin-bottom: 9px;
+      background: #fff0f1;
+      box-shadow: 0 2px 7px rgba(62, 30, 35, .08);
+    }
+
+    .person-card.selected .person-avatar { border-color: #bd2639; }
+
+    .person-name {
+      font-size: .8rem;
+      font-weight: 700;
+      color: #49383b;
+      line-height: 1.25;
+    }
+
+    /* Inputs e Textareas */
+    .input-voter, .input-text-answer {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1.5px solid #ead5d8;
+      background: #fffdfd;
+      color: #3e3033;
+      font-size: 1rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .input-voter { margin-top: 9px; cursor: pointer; }
+    .input-voter:focus, .input-text-answer:focus {
+      border-color: #bd2639;
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(189, 38, 57, .1);
+    }
+
+    .input-voter option { color: #35272a; background: #fff; }
+
+    .btn-primary {
+      width: 100%;
+      padding: 18px 22px;
+      border: none;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #d13a4d, #a91f33);
+      color: #fff;
+      font-size: 1.08rem;
+      font-weight: 700;
+      font-family: inherit;
+      letter-spacing: .1px;
+      cursor: pointer;
+      box-shadow: 0 9px 22px rgba(189, 38, 57, .22);
+      transition: transform .2s ease, box-shadow .2s ease, opacity .2s ease;
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(189, 38, 57, .28); }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-primary:disabled { opacity: .56; cursor: not-allowed; box-shadow: none; }
+
+    /* Recap do Votante */
+    .recap-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid #f1e5e6;
+      color: #49383b;
+    }
+
+    .recap-item:last-child { border-bottom: none; }
+    .recap-chosen {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff1f2;
+      padding: 6px 13px 6px 7px;
+      border-radius: 99px;
+      border: 1px solid #efcbd0;
+      flex-shrink: 0;
+      max-width: 55%;
+      color: #812333;
+    }
+
+    .recap-chosen img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .recap-text-badge {
+      background: #fff4f4;
+      padding: 8px 14px;
+      border-radius: 12px;
+      border: 1px solid #efd4d7;
+      font-size: .9rem;
+      color: #a32639;
+      max-width: 55%;
+      word-break: break-word;
+    }
+
+    /* Admin Pódio */
+    .podium-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 14px;
+      border-radius: 13px;
+      margin-bottom: 8px;
+      background: #fffafa;
+      border: 1px solid #f3e7e8;
+      color: #49383b;
+    }
+
+    .rank-1 { background: linear-gradient(90deg, rgba(241, 205, 126, .2), #fffdfb); border-left: 4px solid #d8aa48; }
+    .rank-2 { background: linear-gradient(90deg, rgba(192, 192, 192, .18), #fffdfb); border-left: 4px solid #b7b7b7; }
+    .rank-3 { background: linear-gradient(90deg, rgba(205, 127, 50, .15), #fffdfb); border-left: 4px solid #cd7f32; }
+
+    .text-answer-admin {
+      background: #fff7f7;
+      border: 1px solid #f2e0e2;
+      border-left: 3px solid var(--red-natal);
+      padding: 11px 14px;
+      border-radius: 9px;
+      margin-bottom: 8px;
+      font-size: .95rem;
+      color: #554246;
+    }
+
+    #admin-section > .glass-card:first-child { align-items: center; }
+    #admin-section h2 { color: #a92336 !important; }
+    #admin-section #total-votes-count { color: var(--text-muted) !important; }
+    #admin-section > .glass-card:first-child button {
+      background: #bd2639 !important;
+      color: #fff !important;
+      box-shadow: 0 4px 12px rgba(189, 38, 57, .16);
+    }
+
+    .admin-trigger {
+      text-align: center;
+      margin-top: 38px;
+    }
+
+    .admin-trigger button {
+      background: rgba(255,255,255,.72);
+      border: 1px solid #ead5d8;
+      color: #8a7075;
+      padding: 9px 17px;
+      border-radius: 99px;
+      font-family: inherit;
+      font-size: .8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .2s ease;
+    }
+
+    .admin-trigger button:hover {
+      color: #a92336;
+      border-color: #dbaab1;
+      background: #fff;
+    }
+
+    button:focus-visible, .person-card:focus-visible, select:focus-visible, input:focus-visible {
+      outline: 3px solid rgba(189, 38, 57, .25);
+      outline-offset: 3px;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 640px) {
+      .container { padding: 15px 12px 28px; }
+      header { padding: 48px 18px 43px; margin: 4px 0 23px; border-radius: 23px; }
+      .badge { font-size: .68rem; padding: 7px 12px; margin-bottom: 15px; }
+      h1 { font-size: clamp(2rem, 9vw, 3rem); padding: 0 4px; }
+      header p { font-size: .93rem; max-width: 390px; }
+      .glass-card { padding: 19px 15px; border-radius: 17px; margin-bottom: 16px; }
+      .question-header { gap: 10px; margin-bottom: 16px; }
+      .q-number { width: 34px; height: 34px; border-radius: 10px; }
+      .q-title { font-size: 1.05rem; }
+      .options-grid { grid-template-columns: repeat(auto-fill, minmax(94px, 1fr)); gap: 8px; }
+      .person-card { min-height: 116px; padding: 11px 5px; border-radius: 13px; }
+      .person-avatar { width: 59px; height: 59px; }
+      .person-name { font-size: .73rem; }
+      .btn-primary { padding: 16px 14px; font-size: 1rem; }
+      .recap-item { align-items: flex-start; flex-direction: column; gap: 8px; }
+      .recap-chosen, .recap-text-badge { max-width: 100%; }
+      .podium-row { padding: 10px 9px; font-size: .86rem; }
+      .podium-row > div { gap: 7px !important; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="badge">Edição Oficial de Natal</div>
+      <h1>Melhores do Ano dos Primos 2026</h1>
+      <p>A premiação ocorrerá no natal dos primos.</p>
+    </header>
+
+    <!-- TELA 1: VOTAÇÃO -->
+    <main id="voting-section">
+      <div class="glass-card">
+        <label for="voter-name" style="font-weight: 600; color: var(--gold);">Quem está votando?</label>
+        <select id="voter-name" class="input-voter">
+          <option value="">-- Selecione seu nome na lista --</option>
+        </select>
+      </div>
+
+      <div id="questions-container"></div>
+
+      <button id="submit-btn" class="btn-primary" onclick="enviarVotos()">Finalizar e Salvar Meus Votos</button>
+    </main>
+
+    <!-- TELA 2: RECAP PÓS-VOTO -->
+    <section id="recap-section" class="glass-card hidden" style="text-align: center;">
+      <h2 style="font-family: 'Playfair Display', serif; color: var(--gold); font-size: 1.9rem; margin-bottom: 8px;">
+        Você terminou de votar!
+      </h2>
+      <p style="color: var(--text-muted); margin-bottom: 24px;">
+        Suas respostas foram registradas com sucesso. Confira abaixo o resumo dos seus votos:
+      </p>
+      <div id="recap-list" style="text-align: left;"></div>
+    </section>
+
+    <!-- TELA 3: ÁREA DO ADMINISTRADOR -->
+    <section id="admin-section" class="hidden">
+      <div class="glass-card" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div>
+          <h2 style="color: var(--gold);">Apuração Oficial 2026</h2>
+          <p id="total-votes-count" style="color: var(--text-muted); font-size: 0.9rem;">Carregando votos...</p>
+        </div>
+        <button onclick="carregarResultadosAdmin()" style="padding: 10px 16px; border-radius: 10px; border: none; background: var(--gold); color: #071914; font-weight: 700; cursor: pointer;">Atualizar</button>
+      </div>
+      <div id="admin-results-container"></div>
+    </section>
+
+    <div class="admin-trigger">
+      <button onclick="abrirAdmin()">Área do Organizador</button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. CONFIGURAÇÕES PRINCIPAIS (COLE A URL DO APPS SCRIPT E AS FOTOS AQUI!)
+    // =========================================================================
+
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwxjUsuMg9LPzo6K5d3uGgjVKUAcbfnoIMwgUADxXQMyhb7w3_5LjmDW0ANzQngSz9s/exec";
+    const SENHA_ADMIN = "analinda";
+
+    // Troque o link da foto de cada participante uma única vez aqui embaixo.
+    // Dica: se criar uma pasta "fotos" no GitHub, use ex: "fotos/ana.jpg"
+    const PARTICIPANTES = [
+      { id: "ana",             nome: "ANA",                foto: "fotos/ana.jpg" },
+      { id: "amanda",          nome: "AMANDA",             foto: "fotos/amanda.jpg" },
+      { id: "gustavo",         nome: "GUSTAVO",            foto: "fotos/gustavo.jpg" },
+      { id: "carol",           nome: "CAROL",              foto: "fotos/carol.jpg" },
+      { id: "camila",          nome: "CAMILA",             foto: "fotos/camila.jpg" },
+      { id: "marcelo",         nome: "MARCELO",            foto: "fotos/marcelo.jpg" },
+      { id: "jessica",         nome: "JESSICA",             foto: "fotos/jessica.jpg" },
+      { id: "mariagabriela",   nome: "MARIA GABRIELA",     foto: "fotos/maria.jpg" },
+      { id: "rafael",          nome: "RAFAEL",             foto: "fotos/rafael.jpg" },
+      { id: "marcosgabriela",  nome: "MARCOS DA GABRIELA", foto: "fotos/marcosgabi.jpg" },
+      { id: "bruna",           nome: "BRUNA",              foto: "fotos/bruna.jpg" },
+      { id: "ivan",            nome: "IVAN",               foto: "fotos/ivan.jpg" },
+      { id: "alisson",         nome: "ALISSON",            foto: "fotos/alisson.jpg" },
+      { id: "gisele",          nome: "GISELE",             foto: "fotos/gisele.jpg" },
+      { id: "alex",            nome: "ALEX",               foto: "fotos/alex.jpg" },
+      { id: "mateus",           nome: "MATEUS",              foto: "fotos/mateus.jpg" },
+      { id: "marcosjessica",   nome: "MARCOS DA JESSICA",  foto: "fotos/marcosjessica.jpg" }
+    ];
+
+    // Lista das 29 perguntas (tipo: "pessoa" mostra as fotos | tipo: "texto" mostra campo para digitar)
+    const PERGUNTAS = [
+      { titulo: "O mais fofoqueiro", tipo: "pessoa" },
+      { titulo: "O mais atrasado", tipo: "pessoa" },
+      { titulo: "O mais dorminhoco", tipo: "pessoa" },
+      { titulo: "O mais engraçado", tipo: "pessoa" },
+      { titulo: "O mais estressado", tipo: "pessoa" },
+      { titulo: "O mais comilão", tipo: "pessoa" },
+      { titulo: "O mais chorão", tipo: "pessoa" },
+      { titulo: "O mais falante", tipo: "pessoa" },
+      { titulo: "O mais sumido", tipo: "pessoa" },
+      { titulo: "O mais reclamão", tipo: "pessoa" },
+      { titulo: "O maior causo do ano", tipo: "pessoa" },
+      { titulo: "O mais sem filtro", tipo: "pessoa" },
+      { titulo: "O mais dramático", tipo: "pessoa" },
+      { titulo: "O mais provável de aprontar", tipo: "pessoa" },
+      { titulo: "O rei / rainha das desculpas", tipo: "pessoa" },
+      { titulo: "O mais esquecido", tipo: "pessoa" },
+      { titulo: "O que mais passa vergonha", tipo: "pessoa" },
+      { titulo: "O mais curioso da família", tipo: "pessoa" },
+      { titulo: "O mais competitivo", tipo: "pessoa" },
+      { titulo: "O mais carinhoso", tipo: "pessoa" },
+      { titulo: "O mais parceiro", tipo: "pessoa" },
+      { titulo: "O mais prestativo", tipo: "pessoa" },
+      { titulo: "O mais divertido", tipo: "pessoa" },
+      { titulo: "O que mais une a família", tipo: "pessoa" },
+      { titulo: "Revelação do ano", tipo: "texto", placeholder: "Digite quem ou o que foi a revelação do ano..." },
+      { titulo: "Casal do ano", tipo: "pessoa" },
+      { titulo: "Bebê do ano", tipo: "pessoa" },
+      { titulo: "Melhor momento em família", tipo: "texto", placeholder: "Descreva o melhor momento em família de 2026..." },
+      { titulo: "Frase do ano", tipo: "texto", placeholder: "Escreva a frase que marcou o ano..." },
+      { titulo: "O acontecimento mais marcante", tipo: "texto", placeholder: "Qual foi o acontecimento mais marcante do ano?" }
+    ];
+
+    // =========================================================================
+    // 2. LÓGICA DO SISTEMA (NÃO PRECISA MEXER)
+    // =========================================================================
+    const respostasSelecionadas = {};
+
+    function iniciar() {
+      const selectVotante = document.getElementById("voter-name");
+      PARTICIPANTES.forEach(p => {
+        const opt = document.createElement("option");
+        opt.value = p.nome;
+        opt.textContent = p.nome;
+        selectVotante.appendChild(opt);
+      });
+
+      const container = document.getElementById("questions-container");
+      PERGUNTAS.forEach((q, qIndex) => {
+        const card = document.createElement("div");
+        card.className = "glass-card";
+        card.id = `question-card-${qIndex}`;
+
+        let bodyHTML = "";
+        if (q.tipo === "pessoa") {
+          const optionsHTML = PARTICIPANTES.map(p => `
+            <div class="person-card" id="card-${qIndex}-${p.id}" onclick="selecionarOpcao(${qIndex}, '${p.id}')">
+              <img src="${p.foto}" alt="${p.nome}" class="person-avatar" onerror="this.src='https://api.dicebear.com/7.x/avataaars/svg?seed=${p.id}'">
+              <div class="person-name">${p.nome}</div>
+            </div>
+          `).join("");
+          bodyHTML = `<div class="options-grid">${optionsHTML}</div>`;
+        } else {
+          bodyHTML = `
+            <input
+              type="text"
+              class="input-text-answer"
+              id="text-input-${qIndex}"
+              placeholder="${q.placeholder}"
+              oninput="digitarTexto(${qIndex}, this.value)"
+            />
+          `;
+        }
+
+        card.innerHTML = `
+          <div class="question-header">
+            <div class="q-number">${qIndex + 1}</div>
+            <div class="q-title">${q.titulo}</div>
+          </div>
+          ${bodyHTML}
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function selecionarOpcao(qIndex, personId) {
+      respostasSelecionadas[qIndex] = personId;
+      PARTICIPANTES.forEach(p => {
+        const el = document.getElementById(`card-${qIndex}-${p.id}`);
+        if (p.id === personId) el.classList.add("selected");
+        else el.classList.remove("selected");
+      });
+    }
+
+    function digitarTexto(qIndex, valor) {
+      if (valor.trim().length > 0) {
+        respostasSelecionadas[qIndex] = valor.trim();
+      } else {
+        delete respostasSelecionadas[qIndex];
+      }
+    }
+
+    async function enviarVotos() {
+      const votante = document.getElementById("voter-name").value;
+      if (!votante) {
+        alert("Por favor, selecione o seu nome no topo da página antes de enviar!");
+        document.getElementById("voter-name").focus();
+        return;
+      }
+
+      // Verifica se alguma pergunta ficou sem resposta e rola até ela
+      for (let i = 0; i < PERGUNTAS.length; i++) {
+        if (!respostasSelecionadas[i]) {
+          alert(`Faltou responder a pergunta ${i + 1}: "${PERGUNTAS[i].titulo}"`);
+          document.getElementById(`question-card-${i}`).scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
+      }
+
+      const btn = document.getElementById("submit-btn");
+      btn.disabled = true;
+      btn.textContent = "Salvando seus votos...";
+
+      const payloadRespostas = PERGUNTAS.map((q, idx) => {
+        if (q.tipo === "pessoa") {
+          const pessoa = PARTICIPANTES.find(p => p.id === respostasSelecionadas[idx]);
+          return { pergunta: q.titulo, tipo: "pessoa", escolhidoId: pessoa.id, escolhidoNome: pessoa.nome };
+        } else {
+          return { pergunta: q.titulo, tipo: "texto", textoResposta: respostasSelecionadas[idx] };
+        }
+      });
+
+      try {
+        if (GOOGLE_SCRIPT_URL.startsWith("http")) {
+          await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ votante, respostas: payloadRespostas })
+          });
+        }
+        mostrarRecap(payloadRespostas);
+      } catch (err) {
+        alert("Erro ao enviar votos. Verifique sua conexão e tente novamente.");
+        btn.disabled = false;
+        btn.textContent = "Finalizar e Salvar Meus Votos";
+      }
+    }
+
+    function mostrarRecap(respostas) {
+      document.getElementById("voting-section").classList.add("hidden");
+      const recapSection = document.getElementById("recap-section");
+      const recapList = document.getElementById("recap-list");
+
+      recapList.innerHTML = respostas.map((item, idx) => {
+        if (item.tipo === "pessoa") {
+          const pessoa = PARTICIPANTES.find(p => p.id === item.escolhidoId);
+          return `
+            <div class="recap-item">
+              <div style="font-size: 0.95rem;"><strong>${idx + 1}.</strong> ${item.pergunta}</div>
+              <div class="recap-chosen">
+                <img src="${pessoa.foto}" alt="${pessoa.nome}">
+                <span style="font-weight: 600; font-size: 0.85rem;">${pessoa.nome}</span>
+              </div>
+            </div>
+          `;
+        } else {
+          return `
+            <div class="recap-item">
+              <div style="font-size: 0.95rem;"><strong>${idx + 1}.</strong> ${item.pergunta}</div>
+              <div class="recap-text-badge">"${item.textoResposta}"</div>
+            </div>
+          `;
+        }
+      }).join("");
+
+      recapSection.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function abrirAdmin() {
+      const senha = prompt("Digite a senha do organizador:");
+      if (senha === SENHA_ADMIN) {
+        document.getElementById("voting-section").classList.add("hidden");
+        document.getElementById("recap-section").classList.add("hidden");
+        document.getElementById("admin-section").classList.remove("hidden");
+        carregarResultadosAdmin();
+      } else if (senha !== null) {
+        alert("Senha incorreta!");
+      }
+    }
+
+    async function carregarResultadosAdmin() {
+      const container = document.getElementById("admin-results-container");
+      const countEl = document.getElementById("total-votes-count");
+
+      if (!GOOGLE_SCRIPT_URL.startsWith("http")) {
+        countEl.textContent = "Configure a URL do Google Apps Script no código para ler os votos reais.";
+        return;
+      }
+
+      container.innerHTML = "<p style='text-align:center; padding: 20px;'>Buscando votos na planilha...</p>";
+
+      try {
+        const res = await fetch(GOOGLE_SCRIPT_URL);
+        const votos = await res.json();
+        countEl.textContent = `Total de pessoas que votaram: ${votos.length} de ${PARTICIPANTES.length}`;
+
+        container.innerHTML = PERGUNTAS.map((q, qIdx) => {
+          if (q.tipo === "pessoa") {
+            const contagem = {};
+            PARTICIPANTES.forEach(p => contagem[p.nome] = { nome: p.nome, foto: p.foto, qtd: 0 });
+
+            votos.forEach(v => {
+              const resp = v.respostas[qIdx];
+              if (resp && contagem[resp.escolhidoNome]) {
+                contagem[resp.escolhidoNome].qtd++;
+              }
+            });
+
+            const ranking = Object.values(contagem)
+              .filter(item => item.qtd > 0)
+              .sort((a, b) => b.qtd - a.qtd);
+
+            const medalhas = ["1º Lugar", "2º Lugar", "3º Lugar"];
+            const rowsHTML = ranking.length ? ranking.map((item, idx) => {
+              const rankClass = idx < 3 ? `rank-${idx + 1}` : "";
+              const labelPosicao = idx < 3 ? medalhas[idx] : `${idx + 1}º Lugar`;
+              return `
+                <div class="podium-row ${rankClass}">
+                  <div style="display:flex; align-items:center; gap: 12px;">
+                    <span style="font-weight: 700; min-width: 85px;">${labelPosicao}</span>
+                    <img src="${item.foto}" style="width:36px; height:36px; border-radius:50%; object-fit:cover;">
+                    <span style="font-weight: 600;">${item.nome}</span>
+                  </div>
+                  <span style="font-weight: 800; color: var(--gold);">${item.qtd} voto(s)</span>
+                </div>
+              `;
+            }).join("") : "<p style='color: var(--text-muted); font-size: 0.9rem;'>Nenhum voto computado ainda.</p>";
+
+            return `
+              <div class="glass-card">
+                <div class="question-header">
+                  <div class="q-number">${qIdx + 1}</div>
+                  <div class="q-title">${q.titulo}</div>
+                </div>
+                ${rowsHTML}
+              </div>
+            `;
+          } else {
+            // Exibição das respostas escritas para o organizador
+            const textosHTML = votos.map(v => {
+              const resp = v.respostas[qIdx];
+              if (!resp || !resp.textoResposta) return "";
+              return `<div class="text-answer-admin">"${resp.textoResposta}"</div>`;
+            }).join("") || "<p style='color: var(--text-muted); font-size: 0.9rem;'>Nenhuma resposta escrita ainda.</p>";
+
+            return `
+              <div class="glass-card">
+                <div class="question-header">
+                  <div class="q-number">${qIdx + 1}</div>
+                  <div class="q-title">${q.titulo}</div>
+                </div>
+                ${textosHTML}
+              </div>
+            `;
+          }
+        }).join("");
+
+      } catch (e) {
+        container.innerHTML = "<p>Erro ao carregar resultados. Verifique se o Apps Script foi implantado como 'Qualquer pessoa'.</p>";
+      }
+    }
+
+    iniciar();
+  </script>
+</body>
+</html>
